@@ -1,4 +1,9 @@
 jobs:
+  on:
+    workflow_dispatch: 
+    push:
+      branches:
+      - main
   list-files:
     runs-on: ubuntu-latest
     steps:
